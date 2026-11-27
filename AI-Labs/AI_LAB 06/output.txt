@@ -1,0 +1,4 @@
+Inference Results:
+-------------------
+Model Checking: True
+Resolution: False

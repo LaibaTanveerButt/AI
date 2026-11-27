@@ -1,0 +1,25 @@
+------------GRID SEARCH ----------
+BFS Path: [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8), (0, 9), (0, 10), (0, 11), (0, 12), (0, 13), (0, 14), (0, 15), (0, 16), (0, 17), (0, 18), (0, 19)]
+BFS Nodes Explored: 210
+DFS Path: [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8), (0, 9), (0, 10), (0, 11), (0, 12), (0, 13), (0, 14), (0, 15), (0, 16), (0, 17), (0, 18), (0, 19)]
+DFS Nodes Explored: 20
+
+------------ GRAPH SEARCH -------------
+A* Path: ['A', 'B', 'E', 'J', 'O', 'T']
+A* Cost: 20
+A* Explored: ['A', 'C', 'G', 'L', 'Q', 'B', 'H', 'E', 'J', 'O', 'M', 'R', 'D', 'I', 'N', 'F', 'T']
+
+-------------- GAME SEARCH ----------------
+Minimax Result: 530
+Alpha-Beta Result: 530
+
+-------------- KNOWLEDGE BASE ----------------
+Query E: False
+
+------------------- FIRST-ORDER LOGIC -----------------
+All critical assigned: True
+P1 assigned: False
+
+---------------- PROBABILITY ENGINE ------------------
+P(PatientStatus=critical): 1.1
+P(PatientStatus=critical | Treatment=ICU): 0.5384615384615385

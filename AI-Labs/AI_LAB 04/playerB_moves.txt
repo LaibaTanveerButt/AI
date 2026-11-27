@@ -1,0 +1,11 @@
+10
+sabotage -4 -3 3
+attack -5 -4 5
+block_trade -3 0 2
+ambush -3 -2 3
+steal_resources -3 0 1
+disrupt_research -4 0 3
+counter_spy -2 -1 2
+trap -3 -3 4
+raid -4 -2 3
+diplomatic_block -2 -2 1

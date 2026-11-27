@@ -1,0 +1,10 @@
+FOL Evaluation Results
+----------------------
+All CS101 enrollments are valid students
+Ali is enrolled in at least one course
+Zara is not enrolled in any course
+Zara is not enrolled in any course
+All core courses have at least one student
+Ali has not completed any course
+Students with multiple courses: Usman, Ayesha, Danish, Ali, Ahmed, Hamza, Sara, Noor
+Zara is not enrolled in any core course
